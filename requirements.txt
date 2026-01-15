@@ -1,0 +1,16 @@
+langgraph
+langchain
+langchain-google-genai
+google-generativeai
+googlemaps
+scikit-learn==1.6.1
+xgboost
+streamlit
+beautifulsoup4
+pandas
+numpy==2.0.2
+joblib
+python-dotenv
+pydantic
+lightgbm
+shap==0.50.0
